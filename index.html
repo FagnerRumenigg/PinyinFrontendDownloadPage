@@ -82,6 +82,7 @@
           <li>Ver o acervo em estante ou em lista.</li>
           <li>Buscar por título ou ISBN.</li>
           <li>Consultar e editar os detalhes de cada exemplar.</li>
+          <li>Atualizar o aplicativo por ele mesmo, quando houver versão nova.</li>
         </ul>
         <p class="note">Coleções, empréstimos e lista de compras ainda não estão disponíveis.</p>
       </section>
@@ -109,8 +110,12 @@
       <section aria-labelledby="dados">
         <h2 id="dados">Seus dados</h2>
         <p>
-          Não há conta nem envio de dados pela internet. Tudo fica na pasta
+          Não há conta, e o seu acervo não é enviado pela internet. Tudo fica na pasta
           <code>%APPDATA%\Biblioteca</code>, mantida quando você atualiza ou desinstala o aplicativo.
+        </p>
+        <p>
+          Ao abrir, o aplicativo consulta o GitHub para saber se há uma versão nova. Ele só baixa se
+          você pedir, e funciona normalmente sem internet.
         </p>
         <p>
           Para fazer uma cópia de segurança, feche o aplicativo e copie dessa pasta todos os arquivos

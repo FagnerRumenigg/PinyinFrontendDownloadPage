@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Biblioteca — organize seus livros, HQs e mangás</title>
+    <meta name="description" content="Aplicativo gratuito para Windows que organiza o seu acervo, funciona sem internet e guarda os dados no seu computador." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://fagnerrumenigg.github.io/PinyinFrontendDownloadPage/" />
+    <meta property="og:title" content="Biblioteca — organize seus livros, HQs e mangás" />
+    <meta property="og:description" content="Aplicativo gratuito para Windows que organiza o seu acervo, funciona sem internet e guarda os dados no seu computador." />
+    <meta property="og:image" content="https://fagnerrumenigg.github.io/PinyinFrontendDownloadPage/capturas/estante-claro.png" />
+    <link rel="icon" href="icone.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="estilo.css" />
+  </head>
+  <body>
+    <header>
+      <img class="logo" src="icone.svg" width="80" height="80" alt="" />
+      <h1>Biblioteca</h1>
+      <p class="lead">
+        Organize seus livros, HQs e mangás em uma estante só sua. É gratuito, funciona sem internet
+        e os dados ficam no seu computador.
+      </p>
+      <p>
+        <a class="download" href="https://github.com/FagnerRumenigg/PinyinFrontend/releases/latest/download/Biblioteca-Setup.exe">Baixar para Windows</a>
+      </p>
+      <p class="note">
+        Windows 10 ou 11, 64 bits · download de cerca de 200 MB ·
+        <a href="https://github.com/FagnerRumenigg/PinyinFrontend/releases/latest">versões e hash SHA-256</a>
+      </p>
+    </header>
+
+    <main>
+      <section aria-labelledby="telas">
+        <h2 id="telas">Como é</h2>
+        <div class="screens">
+          <figure>
+            <a href="capturas/estante-claro.png">
+              <picture>
+                <source srcset="capturas/estante-escuro.png" media="(prefers-color-scheme: dark)" />
+                <img src="capturas/estante-claro.png" width="1600" height="1000" loading="lazy" alt="Livros exibidos em uma estante, agrupados por série" />
+              </picture>
+            </a>
+            <figcaption>Estante, com as séries agrupadas</figcaption>
+          </figure>
+          <figure>
+            <a href="capturas/lista-claro.png">
+              <picture>
+                <source srcset="capturas/lista-escuro.png" media="(prefers-color-scheme: dark)" />
+                <img src="capturas/lista-claro.png" width="1600" height="1000" loading="lazy" alt="Tabela de exemplares com título, autor, série e volume" />
+              </picture>
+            </a>
+            <figcaption>Lista, com ordenação e páginas</figcaption>
+          </figure>
+          <figure>
+            <a href="capturas/detalhes-claro.png">
+              <picture>
+                <source srcset="capturas/detalhes-escuro.png" media="(prefers-color-scheme: dark)" />
+                <img src="capturas/detalhes-claro.png" width="1600" height="1000" loading="lazy" alt="Tela com edição, série e observações de um livro" />
+              </picture>
+            </a>
+            <figcaption>Detalhes de cada exemplar</figcaption>
+          </figure>
+          <figure>
+            <a href="capturas/cadastro-claro.png">
+              <picture>
+                <source srcset="capturas/cadastro-escuro.png" media="(prefers-color-scheme: dark)" />
+                <img src="capturas/cadastro-claro.png" width="1600" height="1000" loading="lazy" alt="Formulário para adicionar um exemplar" />
+              </picture>
+            </a>
+            <figcaption>Cadastro que só exige o título</figcaption>
+          </figure>
+        </div>
+        <p class="note">Livros e autores das capturas são fictícios. O tema pode ser claro ou escuro.</p>
+      </section>
+
+      <section aria-labelledby="recursos">
+        <h2 id="recursos">O que já dá para fazer</h2>
+        <ul>
+          <li>Cadastrar um exemplar informando apenas o título.</li>
+          <li>Reaproveitar autores e editora ao cadastrar outro volume da mesma série.</li>
+          <li>Ver o acervo em estante ou em lista.</li>
+          <li>Buscar por título ou ISBN.</li>
+          <li>Consultar e editar os detalhes de cada exemplar.</li>
+        </ul>
+        <p class="note">Coleções, empréstimos e lista de compras ainda não estão disponíveis.</p>
+      </section>
+
+      <section aria-labelledby="instalacao">
+        <h2 id="instalacao">Como instalar</h2>
+        <p>
+          O instalador ainda não tem assinatura digital. Por isso o navegador pode pedir confirmação
+          para manter o arquivo, e o Windows pode avisar que o editor é desconhecido.
+        </p>
+        <ol>
+          <li>Abra o <code>Biblioteca-Setup.exe</code>.</li>
+          <li>
+            Se aparecer “O Windows protegeu o computador”, clique em <strong>Mais informações</strong>
+            e depois em <strong>Executar assim mesmo</strong>.
+          </li>
+          <li>Aguarde: o aplicativo é instalado só para o seu usuário, sem pedir administrador.</li>
+        </ol>
+        <p class="note">
+          Ocupa cerca de 425 MB depois de instalado e não precisa de mais nenhum programa. A primeira
+          abertura pode levar alguns segundos.
+        </p>
+      </section>
+
+      <section aria-labelledby="dados">
+        <h2 id="dados">Seus dados</h2>
+        <p>
+          Não há conta nem envio de dados pela internet. Tudo fica na pasta
+          <code>%APPDATA%\Biblioteca</code>, mantida quando você atualiza ou desinstala o aplicativo.
+        </p>
+        <p>
+          Para fazer uma cópia de segurança, feche o aplicativo e copie dessa pasta todos os arquivos
+          que começam com <code>pinyin.db</code>.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Código aberto, sob a licença MIT:
+        <a href="https://github.com/FagnerRumenigg/PinyinFrontend">interface</a> e <a href="https://github.com/FagnerRumenigg/PinyinBackend">back-end</a>.
+      </p>
+      <p class="note">
+        Um projeto de <a href="https://github.com/FagnerRumenigg">FagnerRumenigg</a>, com o nome interno Pinyin.
+      </p>
+    </footer>
+  </body>
+</html>

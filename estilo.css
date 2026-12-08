@@ -1,0 +1,143 @@
+@font-face {
+  font-family: 'Source Serif 4';
+  src: url('fontes/source-serif-4-latin-wght-normal.woff2') format('woff2');
+  font-weight: 200 900;
+  font-display: swap;
+}
+
+/* The same palettes of the application */
+:root {
+  color-scheme: light dark;
+  --color-background: #c4c4c1;
+  --color-surface: #d7d7d4;
+  --color-text: #1d1d1b;
+  --color-text-muted: #43433f;
+  --color-primary: #f0c032;
+  --color-on-primary: #1f1900;
+  --color-accent: #6e5300;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-background: #121016;
+    --color-surface: #211b29;
+    --color-text: #f2edf5;
+    --color-text-muted: #c2b5cb;
+    --color-primary: #b89af6;
+    --color-on-primary: #121016;
+    --color-accent: #eaa0d2;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font: 1.125rem/1.6 'Source Serif 4', Georgia, serif;
+}
+
+header,
+main,
+footer {
+  max-width: 62rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+header {
+  padding-top: 3rem;
+  text-align: center;
+}
+
+h1 {
+  margin: 0.5rem 0;
+  font-size: 3rem;
+  line-height: 1.1;
+}
+
+h2 {
+  margin-top: 0;
+  line-height: 1.2;
+}
+
+a {
+  color: var(--color-accent);
+}
+
+a:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.logo {
+  margin: 0 auto;
+}
+
+.lead {
+  max-width: 36rem;
+  margin: 0 auto 1.5rem;
+}
+
+.download {
+  display: inline-block;
+  padding: 0.9rem 2rem;
+  border-radius: 0.6rem;
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.note {
+  color: var(--color-text-muted);
+  font-size: 1rem;
+}
+
+section {
+  margin: 2rem 0;
+  padding: 1.5rem;
+  border: 1px solid var(--color-accent);
+  border-radius: 0.9rem;
+  background: var(--color-surface);
+}
+
+.screens {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+  gap: 1.5rem;
+}
+
+figure {
+  margin: 0;
+}
+
+figure img {
+  border: 1px solid var(--color-accent);
+  border-radius: 0.5rem;
+}
+
+figcaption {
+  margin-top: 0.4rem;
+  color: var(--color-text-muted);
+  font-size: 1rem;
+}
+
+code {
+  overflow-wrap: anywhere;
+}
+
+footer {
+  padding-bottom: 3rem;
+  text-align: center;
+}

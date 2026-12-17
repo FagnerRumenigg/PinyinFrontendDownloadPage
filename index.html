@@ -15,143 +15,146 @@
   </head>
   <body>
     <header>
-      <img class="logo" src="icone.svg" width="80" height="80" alt="" />
+      <img class="logo" src="icone.svg" width="72" height="72" alt="" />
       <h1>Biblioteca</h1>
-      <p class="lead">
-        Organize seus livros, HQs e mangás em uma estante só sua. É gratuito, funciona sem internet
-        e os dados ficam no seu computador.
-      </p>
+      <p class="lead">Seus livros, HQs e mangás num lugar só, guardados neste computador.</p>
       <p>
         <a class="download" href="https://github.com/FagnerRumenigg/PinyinFrontend/releases/latest/download/Biblioteca-Setup.exe">Baixar para Windows</a>
       </p>
       <p class="note">
-        Windows 11, 64 bits · download de cerca de 70 MB ·
+        Gratuito · Windows 11, 64 bits · cerca de 70 MB ·
         <a href="https://github.com/FagnerRumenigg/PinyinFrontend/releases/latest">versões e hash SHA-256</a>
       </p>
     </header>
 
     <main>
-      <section aria-labelledby="telas">
-        <h2 id="telas">Como é</h2>
-        <div class="screens">
-          <figure>
-            <a href="capturas/estante-claro.png">
-              <picture>
-                <source srcset="capturas/estante-escuro.png" media="(prefers-color-scheme: dark)" />
-                <img src="capturas/estante-claro.png" width="1600" height="1000" loading="lazy" alt="Livros exibidos em uma estante, agrupados por série" />
-              </picture>
-            </a>
-            <figcaption>Estante, com as séries agrupadas</figcaption>
-          </figure>
-          <figure>
-            <a href="capturas/lista-claro.png">
-              <picture>
-                <source srcset="capturas/lista-escuro.png" media="(prefers-color-scheme: dark)" />
-                <img src="capturas/lista-claro.png" width="1600" height="1000" loading="lazy" alt="Tabela de exemplares com título, autor, série e volume" />
-              </picture>
-            </a>
-            <figcaption>Lista, com ordenação e páginas</figcaption>
-          </figure>
-          <figure>
-            <a href="capturas/detalhes-claro.png">
-              <picture>
-                <source srcset="capturas/detalhes-escuro.png" media="(prefers-color-scheme: dark)" />
-                <img src="capturas/detalhes-claro.png" width="1600" height="1000" loading="lazy" alt="Tela com edição, série e observações de um livro" />
-              </picture>
-            </a>
-            <figcaption>Detalhes de cada exemplar</figcaption>
-          </figure>
-          <figure>
-            <a href="capturas/cadastro-claro.png">
-              <picture>
-                <source srcset="capturas/cadastro-escuro.png" media="(prefers-color-scheme: dark)" />
-                <img src="capturas/cadastro-claro.png" width="1600" height="1000" loading="lazy" alt="Formulário para adicionar um exemplar" />
-              </picture>
-            </a>
-            <figcaption>Cadastro que só exige o título</figcaption>
-          </figure>
-        </div>
-        <p class="note">Livros e autores das capturas são fictícios. O tema pode ser claro ou escuro.</p>
+      <figure class="hero">
+        <picture>
+          <source srcset="capturas/estante-escuro.png" media="(prefers-color-scheme: dark)" />
+          <img src="capturas/estante-claro.png" width="1600" height="1216" alt="Livros numa estante de madeira, as séries guardadas em boxes" />
+        </picture>
+      </figure>
+
+      <section class="ideas" aria-label="O que dá para fazer">
+        <article>
+          <h2>Cadastre do jeito mais fácil</h2>
+          <p>Só o título já vale. Cadastre uma série inteira de uma vez ou busque a edição pelo ISBN.</p>
+        </article>
+        <article>
+          <h2>Monte as suas estantes</h2>
+          <p>Ponha os livros e arraste para arrumar. Veja de frente, pela lombada ou em pilha.</p>
+        </article>
+        <article>
+          <h2>Não perca nenhum de vista</h2>
+          <p>Anote quem levou cada livro e guarde o que quer comprar.</p>
+        </article>
       </section>
 
-      <section aria-labelledby="recursos">
-        <h2 id="recursos">O que já dá para fazer</h2>
-        <ul>
-          <li>Cadastrar um exemplar informando apenas o título.</li>
-          <li>Preencher o cadastro buscando a edição por ISBN ou título em catálogos públicos.</li>
-          <li>
-            Ver as capas na estante, vindas do catálogo ou de uma foto do seu computador (JPG, PNG,
-            WebP ou HEIC do iPhone), com o enquadramento que você escolher.
-          </li>
-          <li>Reaproveitar autores e editora ao cadastrar outro volume da mesma série.</li>
-          <li>Ver o acervo em estante ou em lista.</li>
-          <li>
-            Montar estantes com várias prateleiras, como um móvel, e ver os livros de frente, de
-            lombada ou em pilha.
-          </li>
-          <li>Arrumar os livros arrastando de uma prateleira para outra, ou deixar o aplicativo organizar.</li>
-          <li>Buscar por título ou ISBN.</li>
-          <li>Consultar e editar os detalhes de cada exemplar.</li>
-          <li>Registrar empréstimos e devoluções, e consultar o histórico.</li>
-          <li>Organizar os exemplares em coleções.</li>
-          <li>
-            Marcar vários livros de uma vez, por série ou por autor, para colocar na estante ou em uma
-            coleção.
-          </li>
-          <li>Filtrar o acervo por coleção e por situação.</li>
-          <li>Guardar o que você quer comprar e cadastrar o exemplar quando ele chegar.</li>
-          <li>
-            Ver o livro chegar à estante, se abrir e receber o carimbo de empréstimo, ligando ou
-            desligando cada animação.
-          </li>
-          <li>Escolher as cores das capas e lombadas dos livros sem imagem.</li>
-          <li>Atualizar o aplicativo por ele mesmo, quando houver versão nova.</li>
-        </ul>
+      <section class="screens" aria-label="Mais telas">
+        <figure>
+          <a href="capturas/lista-claro.png">
+            <picture>
+              <source srcset="capturas/lista-escuro.png" media="(prefers-color-scheme: dark)" />
+              <img src="capturas/lista-claro.png" width="1600" height="1000" loading="lazy" alt="Tabela de exemplares com título, autor, série e volume" />
+            </picture>
+          </a>
+          <figcaption>Lista, com busca e filtros</figcaption>
+        </figure>
+        <figure>
+          <a href="capturas/detalhes-claro.png">
+            <picture>
+              <source srcset="capturas/detalhes-escuro.png" media="(prefers-color-scheme: dark)" />
+              <img src="capturas/detalhes-claro.png" width="1600" height="1000" loading="lazy" alt="Tela com edição, páginas, dados da compra e observações de um livro" />
+            </picture>
+          </a>
+          <figcaption>Detalhes de cada exemplar</figcaption>
+        </figure>
+        <figure>
+          <a href="capturas/cadastro-claro.png">
+            <picture>
+              <source srcset="capturas/cadastro-escuro.png" media="(prefers-color-scheme: dark)" />
+              <img src="capturas/cadastro-claro.png" width="1600" height="1000" loading="lazy" alt="Formulário para adicionar um exemplar" />
+            </picture>
+          </a>
+          <figcaption>Cadastro que só exige o título</figcaption>
+        </figure>
       </section>
+      <p class="note center">Livros e autores das capturas são fictícios. O tema acompanha o do seu Windows.</p>
 
-      <section aria-labelledby="instalacao">
+      <section class="install" aria-labelledby="instalacao">
         <h2 id="instalacao">Como instalar</h2>
-        <p>
-          O instalador ainda não tem assinatura digital. Por isso o navegador pode pedir confirmação
-          para manter o arquivo, e o Windows pode avisar que o editor é desconhecido.
-        </p>
         <ol>
           <li>Abra o <code>Biblioteca-Setup.exe</code>.</li>
           <li>
             Se aparecer “O Windows protegeu o computador”, clique em <strong>Mais informações</strong>
             e depois em <strong>Executar assim mesmo</strong>.
           </li>
-          <li>Aguarde: o aplicativo é instalado só para o seu usuário, sem pedir administrador.</li>
+          <li>Aguarde: ele se instala só para o seu usuário, sem pedir administrador.</li>
         </ol>
-        <p>
-          Se você já usava uma versão anterior à 9.0.0, desinstale-a antes: ela não se atualiza para
-          esta. Seus livros ficam, mas as preferências, como o tema, voltam ao padrão.
-        </p>
         <p class="note">
-          Ocupa cerca de 140 MB depois de instalado e não precisa de mais nenhum programa. A primeira
-          abertura pode levar alguns segundos.
+          O instalador ainda não tem assinatura digital, por isso o aviso. Ocupa cerca de 140 MB
+          depois de instalado e não precisa de mais nenhum programa.
         </p>
       </section>
 
-      <section aria-labelledby="dados">
-        <h2 id="dados">Seus dados</h2>
-        <p>
-          Não há conta, e o seu acervo não é enviado pela internet. Tudo fica na pasta
-          <code>%APPDATA%\Biblioteca</code>, mantida quando você atualiza ou desinstala o aplicativo.
-        </p>
-        <p>
-          Quando você usa a busca no catálogo, o ISBN ou o título digitado é enviado à
-          <a href="https://brasilapi.com.br">BrasilAPI</a> e à
-          <a href="https://openlibrary.org">Open Library</a>. Nem toda edição é encontrada ou tem capa.
-        </p>
-        <p>
-          Ao abrir, o aplicativo consulta o GitHub para saber se há uma versão nova. Ele só baixa se
-          você pedir. Sem internet, só a busca no catálogo e as atualizações deixam de funcionar.
-        </p>
-        <p>
-          Para fazer uma cópia de segurança, feche o aplicativo e copie dessa pasta todos os arquivos
-          que começam com <code>pinyin.db</code> e a pasta <code>covers</code>, onde ficam as capas.
-        </p>
+      <section class="more" aria-label="Saiba mais">
+        <details>
+          <summary>Tudo o que dá para fazer</summary>
+          <ul>
+            <li>Cadastrar um exemplar informando apenas o título, ou uma série inteira de uma vez.</li>
+            <li>Preencher o cadastro buscando a edição por ISBN ou título em catálogos públicos.</li>
+            <li>
+              Ver as capas na estante, vindas do catálogo ou de uma foto do seu computador (JPG, PNG,
+              WebP ou HEIC do iPhone), com o enquadramento que você escolher.
+            </li>
+            <li>Anotar autores como etiquetas, editora, ISBN, número de páginas e os dados da compra.</li>
+            <li>Ver o acervo em estante ou em lista, e buscar por título ou ISBN.</li>
+            <li>
+              Montar estantes com várias prateleiras, como um móvel, com as séries guardadas em boxes,
+              e ver os livros de frente, de lombada ou em pilha.
+            </li>
+            <li>Arrumar os livros arrastando de uma prateleira para outra, ou deixar o aplicativo organizar.</li>
+            <li>Consultar e editar os detalhes de cada exemplar, e das séries, autores e pessoas.</li>
+            <li>Registrar empréstimos e devoluções, e consultar o histórico.</li>
+            <li>Marcar vários livros de uma vez, por série ou por autor, para colocar na estante ou excluir.</li>
+            <li>Guardar o que você quer comprar e cadastrar o exemplar quando ele chegar.</li>
+            <li>
+              Ver o livro chegar à estante, se abrir e receber o carimbo de empréstimo, ligando ou
+              desligando cada animação.
+            </li>
+            <li>Escolher as cores das capas e lombadas dos livros sem imagem, e o visual do aplicativo.</li>
+            <li>Atualizar o aplicativo por ele mesmo, quando houver versão nova.</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Seus dados</summary>
+          <p>
+            Não há conta, e o seu acervo não é enviado pela internet. Tudo fica na pasta
+            <code>%APPDATA%\Biblioteca</code>, mantida quando você atualiza ou desinstala o aplicativo.
+          </p>
+          <p>
+            Quando você usa a busca no catálogo, o ISBN ou o título digitado é enviado à
+            <a href="https://brasilapi.com.br">BrasilAPI</a> e à
+            <a href="https://openlibrary.org">Open Library</a>. Nem toda edição é encontrada ou tem capa.
+          </p>
+          <p>
+            Ao abrir, o aplicativo consulta o GitHub para saber se há uma versão nova. Ele só baixa se
+            você pedir. Sem internet, só a busca no catálogo e as atualizações deixam de funcionar.
+          </p>
+          <p>
+            Para fazer uma cópia de segurança, feche o aplicativo e copie dessa pasta todos os arquivos
+            que começam com <code>pinyin.db</code> e a pasta <code>covers</code>, onde ficam as capas.
+          </p>
+        </details>
+
+        <details>
+          <summary>Já usava uma versão anterior à 9.0.0?</summary>
+          <p>
+            Desinstale-a antes de instalar esta: ela não se atualiza para a nova. Seus livros ficam,
+            mas as preferências, como o tema, voltam ao padrão.
+          </p>
+        </details>
       </section>
     </main>
 

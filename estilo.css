@@ -20,6 +20,8 @@
   /* Square corners, like the edge of a book */
   --radius-control: 3px;
   --radius-surface: 4px;
+  /* Paper lit from above */
+  --paper: linear-gradient(180deg, rgb(255 255 255 / 10%), transparent 60%);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -41,8 +43,20 @@
 }
 
 body {
+  min-height: 100vh;
   margin: 0;
-  background: var(--color-background);
+  /* A warm light at the top, and the page grows darker towards the bottom, like a room */
+  background:
+    radial-gradient(
+      60rem 26rem at 50% 0,
+      color-mix(in srgb, var(--color-primary) 14%, transparent),
+      transparent
+    ),
+    linear-gradient(
+      180deg,
+      var(--color-background),
+      color-mix(in srgb, var(--color-primary) 10%, var(--color-background))
+    );
   color: var(--color-text);
   font: 1.125rem/1.6 'Source Serif 4', Georgia, serif;
 }
@@ -104,10 +118,20 @@ img {
 
 .download {
   display: inline-block;
-  padding: 0.9rem 2.25rem;
+  padding: 0.9rem 2.25rem 0.9rem 2.5rem;
   border-radius: var(--radius-control);
-  background: var(--color-primary);
-  box-shadow: var(--shadow);
+  /* A cover: leather lit from above, with a spine on the left */
+  background-color: var(--color-primary);
+  background-image: linear-gradient(
+    180deg,
+    color-mix(in srgb, white 16%, var(--color-primary)),
+    var(--color-primary) 55%,
+    color-mix(in srgb, black 18%, var(--color-primary))
+  );
+  box-shadow:
+    inset 8px 0 0 rgb(0 0 0 / 16%),
+    inset 0 1px 0 rgb(255 255 255 / 28%),
+    var(--shadow);
   color: var(--color-on-primary);
   font-size: 1.25rem;
   font-weight: 700;
@@ -151,7 +175,8 @@ img {
   padding: 1.25rem 1.5rem 0.5rem;
   border: 1px solid var(--color-line);
   border-radius: var(--radius-surface);
-  background: var(--color-surface);
+  background-color: var(--color-surface);
+  background-image: var(--paper);
   box-shadow: var(--shadow);
 }
 
@@ -195,7 +220,8 @@ details {
   margin-bottom: 0.75rem;
   border: 1px solid var(--color-line);
   border-radius: var(--radius-surface);
-  background: var(--color-surface);
+  background-color: var(--color-surface);
+  background-image: var(--paper);
 }
 
 summary {
